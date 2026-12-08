@@ -1,6 +1,4 @@
-/* ==========================================================
-   الرئيسية: المقدمة
-   ========================================================== */
+/
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -49,9 +47,7 @@
   color: var(--text-muted);
 }
 
-/* ==========================================================
-   الرئيسية: اللوحة الداكنة
-   ========================================================== */
+
 .hero-panel {
   position: relative;
   display: flex;
@@ -138,19 +134,17 @@
   background: var(--primary);
 }
 
-/* ==========================================================
-   الرئيسية: لوحة المهارات (محاذاة Grid)
-   ========================================================== */
+
 .skills-board {
   display: grid;
   grid-template-columns: repeat(3, 180px);
   grid-template-rows: repeat(2, 64px);
   gap: 24px;
 
-  justify-content: center;   /* تحريك مجموعة الأعمدة داخل اللوحة */
-  align-content: center;     /* تحريك مجموعة الصفوف داخل اللوحة */
-  justify-items: center;     /* محاذاة العنصر أفقياً داخل خليته */
-  align-items: center;       /* محاذاة العنصر عمودياً داخل خليته */
+  justify-content: center;   
+  align-content: center;    
+  justify-items: center;     
+  align-items: center;       
 
   height: 280px;
   padding: 24px;
@@ -173,15 +167,12 @@
 }
 
 .skill-dark {
-  justify-self: start;       /* استثناء لعنصر واحد: بداية المحور الأفقي */
-  align-self: end;           /* أسفل الخلية */
+  justify-self: start;       
+  align-self: end;          
   background: var(--dark);
   color: var(--surface);
 }
 
-/* ==========================================================
-   أحجام الشاشات
-   ========================================================== */
 @media (max-width: 1023px) {
   .hero-grid {
     grid-template-columns: 1fr;
