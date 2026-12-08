@@ -1,0 +1,21 @@
+.hero-grid{
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: var(--space-5);
+}
+.badge{
+    background-color: transparent;
+}
+.hero-lead{
+    color: var(--text-muted);
+}
+
+.secondary-btn{
+    border-radius: var(--space-5);
+    color: var(--primary);
+}
+html{
+    scroll-behavior: smooth;
+}
