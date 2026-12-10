@@ -34,7 +34,6 @@ h1 {
   background: var(--surface);
 }
 
-/* عرض المعاينة 400 أو أقل */
 @media (max-width: 400px) {
   body {
     padding: 12px;
