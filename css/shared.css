@@ -100,7 +100,8 @@ small {
   scroll-margin-top: 24px;
 }
 
-
+.page-head { padding: 40px 0 32px; }
+.page-lead { max-width: 720px; }
 .container {
   width: min(100% - 48px, 1120px);
   margin-inline: auto;
