@@ -100,14 +100,15 @@ small {
   scroll-margin-top: 24px;
 }
 
-
+.page-head { padding: 40px 0 32px; }
+.page-lead { max-width: 720px; }
 .container {
   width: min(100% - 48px, 1120px);
   margin-inline: auto;
 }
 
 .section {
-  padding-block: var(--space-7);
+  padding-block: var(--space-5);
 }
 
 .heading-section {
@@ -521,4 +522,7 @@ a:focus-visible,
   .footer-site h2 {
     margin-bottom: var(--space-3);
   }
+}
+@media (max-width: 639px) {
+  .page-head { padding: 28px 0 24px; }
 }
