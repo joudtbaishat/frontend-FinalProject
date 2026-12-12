@@ -523,6 +523,3 @@ a:focus-visible,
     margin-bottom: var(--space-3);
   }
 }
-@media (max-width: 639px) {
-  .page-head { padding: 28px 0 24px; }
-}
